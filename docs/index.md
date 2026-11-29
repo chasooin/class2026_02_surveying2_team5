@@ -27,7 +27,7 @@ badge: "DEMO / 실제 관측 결과 아님"
 
 이처럼 대규모 매립이 이루어진 지역에서 해안선은 단순한 지리적 경계가 아니라 개발에 따른 공간 구조의 변화를 보여주는 중요한 지표이다. 따라서 부산신항의 개발 과정을 이해하기 위해서는 매립에 따른 해안선의 변화와 그에 따른 주변 공간의 변화를 함께 살펴볼 필요가 있다.
 
-<img width="1329" height="910" alt="image" src="https://github.com/user-attachments/assets/117e637c-8e4e-4ea1-8df8-02184b802b40" />
+![그림 1. 매립 전 후 부산신항.](figures/부산신항전후.png)
 
 
 그림 1.1. 부산신항 매립 전과 후 사진[[2]](https://www.mois.go.kr/cmm/fms/FileDown.do?atchFileId=FILE_00130465XriwqSQ&fileSn=0)
